@@ -1,0 +1,7 @@
+name=Car Battery Drain Multiplier
+id=CarBatteryDrainMultiplier
+description=Scales vehicle battery discharge without changing alternator charging, fuel use, or other vehicle systems.
+author=Arena.ai
+modversion=1.0.0
+versionMin=42.0
+category=features

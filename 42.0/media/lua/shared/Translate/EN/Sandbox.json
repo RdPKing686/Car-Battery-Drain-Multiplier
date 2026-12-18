@@ -1,0 +1,5 @@
+{
+  "Sandbox_CarBatteryDrainMultiplier": "Car Battery Drain Multiplier",
+  "Sandbox_CarBatteryDrainMultiplier_DrainMultiplier": "Vehicle battery drain multiplier",
+  "Sandbox_CarBatteryDrainMultiplier_DrainMultiplier_tooltip": "Scales vehicle battery discharge: 1.0 is vanilla, values above 1 drain faster, and values below 1 drain slower. Alternator charging and all other vehicle systems are unchanged."
+}
