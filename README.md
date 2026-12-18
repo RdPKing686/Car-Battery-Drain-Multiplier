@@ -36,7 +36,7 @@ In the Sandbox Settings, open the **Car Battery Drain Multiplier** page and set 
 | 2.0 | Twice the vanilla discharge delta |
 | 5.0 | Five times the vanilla discharge delta |
 
-The setting is numeric, with minimum **0.1** and maximum **5.0**. The host or dedicated-server administrator chooses the sandbox value.
+The setting is numeric, with minimum **0.1** and maximum **5.0**. The host or dedicated-server administrator chooses the sandbox value. The Build 42.23 runtime expects the sandbox file header as `VERSION = 1,` (including the trailing comma).
 
 ## Build 42 layout
 
